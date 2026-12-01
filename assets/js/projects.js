@@ -1,4 +1,3 @@
-
 "use strict";
 
 /*
@@ -8,7 +7,66 @@
 
 const projects = [
 
-    // 01. FELIX LEGAL AI
+    // 01. ADESEYEFLOW
+
+    {
+        id: "adeseyeflow",
+
+        title: "AdeseyeFlow",
+
+        category: "ai",
+        categoryLabel: "AI / FINANCIAL TECHNOLOGY / BUSINESS SOFTWARE",
+
+        featured: true,
+        year: "2026",
+
+        description:
+            "An AI-powered business and financial management platform built to help Nigerian small businesses manage sales, expenses, customers, inventory, invoices and financial performance. Combines full-stack software engineering, financial data management and AI-powered business intelligence to transform operational records into actionable business insights.",
+
+        highlights: [
+            "Designed, developed and deployed a full-stack business management platform using Python and Flask, with an integrated dashboard for managing business operations and financial activities.",
+            "Engineered an AI-powered Business Analyst using the Groq API to interpret business records and generate contextual financial summaries, performance insights and actionable recommendations.",
+            "Implemented financial management workflows covering sales, expenses, transactions, customer records, outstanding balances, invoices and inventory operations.",
+            "Developed relational database models and backend operations using Flask, SQLAlchemy and PostgreSQL to support structured business records and financial reporting.",
+            "Implemented secure authentication, business data ownership controls, session management, CSRF protection, request rate limiting and database migration workflows.",
+            "Integrated Supabase PostgreSQL for persistent application data and Supabase S3-compatible storage for business documents and logos.",
+            "Configured Redis-backed rate-limiting infrastructure and deployed the application using Gunicorn and Render.",
+            "Developed responsive frontend components and interactive business intelligence interfaces using JavaScript, HTML5 and CSS3."
+        ],
+
+        technologies: [
+            "Python",
+            "Flask",
+            "Groq API",
+            "PostgreSQL",
+            "SQLAlchemy",
+            "Redis",
+            "Supabase",
+            "S3-Compatible Storage",
+            "Flask-Migrate",
+            "Gunicorn",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "REST APIs",
+            "Render"
+        ],
+
+        image: "assets/images/adeseyeflow.png",
+
+        imageAlt: "AdeseyeFlow AI-powered business and financial management platform",
+
+        demoUrl: "https://adeseyeflow.onrender.com/",
+
+        repoUrl: "https://github.com/felixogunz/adeseyeflow",
+
+        status: "Live Demo",
+
+        accent: "mint"
+    },
+
+
+    // 02. FELIX LEGAL AI
 
     {
         id: "legal-chatbot",
@@ -60,7 +118,7 @@ const projects = [
     },
 
 
-    // 02. FELIX SPAMGUARD AI
+    // 03. FELIX SPAMGUARD AI
 
     {
         id: "spamguard-ai",
@@ -112,7 +170,7 @@ const projects = [
     },
 
 
-    // 03. ESTATEIQ
+    // 04. ESTATEIQ
 
     {
         id: "estateiq",
@@ -166,7 +224,7 @@ const projects = [
     },
 
 
-    // 04. FELIX BUSINESS MANAGER
+    // 05. FELIX BUSINESS MANAGER
 
     {
         id: "felix-business-manager",
